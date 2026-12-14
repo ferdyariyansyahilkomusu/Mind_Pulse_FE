@@ -106,9 +106,9 @@ src/
 ## Clone Repository
 
 ```bash
-git clone https://github.com/shafdaafryanda/Capstone-Project.git
+git clone https://github.com/ferdyariyansyahilkomusu/Mind_Pulse_FE.git
 
-cd Capstone-Project
+cd Mind_Pulse_FE
 ```
 
 ## Install Dependencies
